@@ -4,7 +4,7 @@
 
 ## 项目概述
 
-SimpleCQ 是一个面向计算机生成兵力（CGF）行为训练的开源深度强化学习仿真框架。
+SimpleCQ 是一个面向计算机生成兵力（CGF）行为训练的深度强化学习仿真框架。
 
 SimpleCQ 保留配置驱动的 CGF 想定执行方式，同时提供强化学习训练所需的运行接口。框架可以加载异构模型 DLL，通过 YAML 主题规则路由实体输出，使用可复用任务图推进仿真帧，并通过代理模型连接 Python 侧训练程序。
 
@@ -144,4 +144,4 @@ GitHub Actions 工作流 `.github/workflows/compile.yml` 在 `windows-latest` �
 
 ## 许可证
 
-本项目使用 MIT License。详见 `LICENSE`。
+本项目的第一方代码采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)。第三方组件仍遵循各自的许可证。

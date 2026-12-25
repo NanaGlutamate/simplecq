@@ -4,7 +4,7 @@
 
 ## Overview
 
-SimpleCQ is an open-source framework for computer-generated forces (CGF) behavior training with deep reinforcement learning (DRL).
+SimpleCQ is a framework for computer-generated forces (CGF) behavior training with deep reinforcement learning (DRL).
 
 SimpleCQ keeps scenario execution configurable while exposing the runtime interfaces needed by learning workloads. It loads heterogeneous model DLLs, routes entity outputs through YAML-defined topics, advances simulation frames with a reusable task graph, and connects agent-controlled entities to Python-side reinforcement-learning runners.
 
@@ -144,4 +144,4 @@ The following examples show currently supported workflows:
 
 ## License
 
-This project is released under the MIT License. See `LICENSE`.
+The first-party code in this project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party components remain under their respective licenses.

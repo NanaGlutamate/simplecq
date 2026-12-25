@@ -4,7 +4,7 @@
 
 ## 개요
 
-SimpleCQ는 컴퓨터 생성 전력(CGF) 행동 학습을 위한 오픈소스 심층 강화학습(DRL) 시뮬레이션 프레임워크입니다.
+SimpleCQ는 컴퓨터 생성 전력(CGF) 행동 학습을 위한 심층 강화학습(DRL) 시뮬레이션 프레임워크입니다.
 
 SimpleCQ는 설정 기반 CGF 시나리오 실행 방식을 유지하면서, 학습에 필요한 실행 인터페이스를 제공합니다. 이 프레임워크는 이기종 모델 DLL을 로드하고, YAML로 정의된 토픽 규칙에 따라 엔티티 출력을 라우팅하며, 재사용 가능한 작업 그래프로 시뮬레이션 프레임을 진행하고, 에이전트 모델을 통해 Python 강화학습 러너와 연결됩니다.
 
@@ -144,4 +144,4 @@ GitHub Actions 워크플로 `.github/workflows/compile.yml`은 `windows-latest`�
 
 ## 라이선스
 
-이 프로젝트는 MIT License로 배포됩니다. 자세한 내용은 `LICENSE`를 참조하십시오.
+이 프로젝트의 자체 코드는 [MIT + NO CLAUDE License(MITNC-1.0)](LICENSE)로 배포됩니다. 타사 구성 요소에는 각각의 라이선스가 적용됩니다.
